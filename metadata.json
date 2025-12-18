@@ -1,0 +1,7 @@
+{
+  "name": "Sign Language to Speech AI",
+  "description": "An AI-powered application that recognizes sign language gestures from your camera in real-time and converts them into spoken audio output. See the detected signs visually and hear the translation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
